@@ -1,3 +1,5 @@
+> 本项目已整合到 [ai-video-tools](https://github.com/jiawen-w/ai-video-tools/tree/main/smart-clip)。新版请从该仓库获取，本仓库已归档保留原有版本。
+
 # 🎬 smart-clip — AI 自适应视频剪辑助手
 
 丢给它一个 B站/YouTube 链接（或本地视频），AI 自己看完整条视频，**自己决定剪什么**，产出 1-3 分钟短视频 + 封面备选（附推荐理由）。
